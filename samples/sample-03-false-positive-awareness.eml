@@ -1,0 +1,33 @@
+From: Security Awareness <awareness@company.example.com>
+To: Employee3 <employee3@example.org>
+Subject: Treinamento obrigatório: conscientização contra phishing
+Date: Sat, 27 Jun 2026 17:25:06 -0300
+Message-ID: <178259190610.65475.9604645251197112137@company.example.com>
+Reply-To: security-team@company.example.com
+Return-Path: <bounces@training.company.example.com>
+Received: from training.company.example.com (training.company.example.com
+ [192.0.2.55]) by mail.example.org with ESMTP id GHI789 for
+ <employee3@example.org>; Fri, 26 Jun 2026 14:20:00 -0300
+Authentication-Results: mail.example.org; spf=pass
+ smtp.mailfrom=training.company.example.com; dkim=pass
+ header.d=company.example.com; dmarc=pass header.from=company.example.com
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Ol=C3=A1,
+
+Voc=C3=AA foi inscrito no treinamento obrigat=C3=B3rio de conscientiza=C3=A7=
+=C3=A3o contra phishing.
+
+Acesse o curso no portal oficial da empresa:
+
+https://training.company.example.com/course/phishing-awareness
+
+Prazo de conclus=C3=A3o: 7 dias.
+
+Em caso de d=C3=BAvidas, entre em contato com security-team@company.example.c=
+om.
+
+Atenciosamente,
+Time de Seguran=C3=A7a da Informa=C3=A7=C3=A3o

@@ -1,0 +1,49 @@
+From: Financeiro <financeiro@empresa-cobranca.example.com>
+To: Employee2 <employee2@example.org>
+Subject: Boleto em aberto - pagamento urgente
+Date: Sat, 27 Jun 2026 17:25:06 -0300
+Message-ID:
+ <178259190609.65475.11845832584344457258@empresa-cobranca.example.com>
+Reply-To: financeiro-cobranca@example.net
+Return-Path: <bounce@bulkmail.example.net>
+Received: from bulkmail.example.net (bulkmail.example.net [198.51.100.27]) by
+ mail.example.org with ESMTP id DEF456 for <employee2@example.org>; Fri, 26
+ Jun 2026 11:35:00 -0300
+Authentication-Results: mail.example.org; spf=softfail
+ smtp.mailfrom=bulkmail.example.net; dkim=fail
+ header.d=empresa-cobranca.example.com; dmarc=fail
+ header.from=empresa-cobranca.example.com
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============0379689553197090758=="
+
+--===============0379689553197090758==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Prezado cliente,
+
+Identificamos um boleto em aberto vinculado ao seu CPF/CNPJ.
+
+O não pagamento poderá gerar multa e negativação.
+
+O boleto atualizado está em anexo.
+
+Atenciosamente,
+Departamento Financeiro
+
+--===============0379689553197090758==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+Content-Disposition: attachment; filename="boleto_urgente.html"
+MIME-Version: 1.0
+
+<html>
+  <body>
+    <h2>Boleto atualizado</h2>
+    <p>Clique no bot=C3=A3o abaixo para visualizar o boleto:</p>
+    <a href=3D"https://pagamento-seguro.example.net/boleto?id=3D123456">Visua=
+lizar boleto</a>
+  </body>
+</html>
+
+--===============0379689553197090758==--

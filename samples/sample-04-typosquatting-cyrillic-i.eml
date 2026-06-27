@@ -1,0 +1,29 @@
+From: Microsoft Support <support@mіcrosoft.example.com>
+To: Employee4 <employee4@example.org>
+Subject: Aviso urgente: confirmação de conta necessária
+Date: Sat, 27 Jun 2026 17:25:06 -0300
+Message-ID: <178259190611.65475.15739967478837313028@mіcrosoft.example.com>
+Reply-To: conta-suporte@example.net
+Return-Path: <bounce@mailer-example.net>
+Received: from unknown-host.example.net (unknown-host.example.net
+ [203.0.113.78]) by mail.example.org with ESMTP id JKL012 for
+ <employee4@example.org>; Fri, 26 Jun 2026 12:45:00 -0300
+Authentication-Results: mail.example.org; spf=fail
+ smtp.mailfrom=mailer-example.net; dkim=none; dmarc=fail
+ header.from=mіcrosoft.example.com
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Olá,
+
+Recebemos uma tentativa de acesso incomum em sua conta Microsoft.
+
+Para proteger sua conta, confirme sua identidade clicando no link abaixo:
+
+https://login-mіcrosoft.example.com/verify
+
+Caso contrário, o acesso poderá ser bloqueado em até 30 minutos.
+
+Atenciosamente,
+Equipe de Suporte
